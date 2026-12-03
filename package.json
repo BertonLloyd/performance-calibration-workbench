@@ -1,0 +1,35 @@
+{
+  "name": "performance-calibration-workbench",
+  "private": true,
+  "version": "1.0.0",
+  "description": "年终绩效强制分布与校准工作台。纯前端，数据只在浏览器内计算。",
+  "type": "module",
+  "license": "MIT",
+  "author": "李维天 (BertonLloyd)",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 43123",
+    "build": "tsc --noEmit && vite build",
+    "build:standalone": "tsc --noEmit && vite build --mode standalone && node scripts/rename-standalone.mjs",
+    "test": "vitest run",
+    "preview": "vite preview --host 127.0.0.1 --port 43124"
+  },
+  "dependencies": {
+    "echarts": "^6.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "xlsx": "file:vendor/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2",
+    "vite-plugin-singlefile": "^2.1.0",
+    "vitest": "^3.0.9"
+  }
+}

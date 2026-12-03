@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-standalone
+.DS_Store
+*.local
+.vite
+coverage
+*.log
+.idea
+.vscode
